@@ -52,6 +52,9 @@ ${type: file-name, default: filename-\yyyy\mm\dd-\HH\MM\DD-\weekday.txt}
 - heads
   - 値: 任意の文字列
   - 意味: リストの箇条書きの頭の記号。複数文字の場合はインデントの深さに対応するようになる
+- indent
+  - 値: 任意の文字列。空白を処理できるように先頭と末尾のダブル、シングルクォートは無視される
+  - 意味: インデントの文字
 - height
   - 値: 任意の数値
   - 意味: 入力フォームの高さ (rem)
@@ -62,9 +65,9 @@ ${type: file-name, default: filename-\yyyy\mm\dd-\HH\MM\DD-\weekday.txt}
 
 ### 例
 ```
-${type: list, heads: ・＞, default:
+${type: list, heads: ・＞, indent: '　　', default:
 ・質問
-  ＞回答
+　　＞回答
 }
 ```
 
