@@ -14,9 +14,11 @@
 - default
   - 値: 任意の文字列
   - 意味: 入力フォームのデフォルト値
+  - デフォルト値: \\yyyy-\\mm-\\dd--\\HH-\\MM-\\SS-\\weekday.txt
 - width
   - 値: 任意の数値
   - 意味: 入力フォームの幅 (rem)
+  - デフォルト値: 16
 
 ### 特記事項
 - このオブジェクトの直後の改行は削除されます
@@ -36,6 +38,7 @@ ${type: file-name, default: filename-\yyyy\mm\dd-\HH\MM\DD-\weekday.txt}
 - width
   - 値: 任意の数値
   - 意味: 入力フォームの幅 (rem)
+  - デフォルト値: 16
 
 ### 例
 ```
@@ -51,13 +54,16 @@ ${type: file-name, default: filename-\yyyy\mm\dd-\HH\MM\DD-\weekday.txt}
   - 意味: 入力フォームのデフォルト値
 - heads
   - 値: 任意の文字列
-  - 意味: リストの箇条書きの頭の記号。複数文字の場合はインデントの深さに対応するようになる
+  - 意味: リストの箇条書きの頭の記号。要素の位置がインデントの深さに対応する。空白を処理できるように各要素の先頭と末尾のダブル、シングルクォートは無視される
+  - デフォルト値: ['- ']
 - indent
   - 値: 任意の文字列。空白を処理できるように先頭と末尾のダブル、シングルクォートは無視される
   - 意味: インデントの文字
+  - デフォルト値: '  '
 - height
   - 値: 任意の数値
   - 意味: 入力フォームの高さ (rem)
+  - デフォルト値: 8
 
 ### 特記事項
 - この入力フォームは手動で高さを変更できます
@@ -65,9 +71,9 @@ ${type: file-name, default: filename-\yyyy\mm\dd-\HH\MM\DD-\weekday.txt}
 
 ### 例
 ```
-${type: list, heads: ・＞, indent: '　　', default:
+${type: list, heads: [・, '> '], indent: '　　', default:
 ・質問
-　　＞回答
+　　> 回答
 }
 ```
 
@@ -97,12 +103,15 @@ ${type: list, heads: ・＞, indent: '　　', default:
 - true
   - 値: 任意の文字列
   - 意味: 入力フォームがオンの時に埋め込まれる文字列
+  - デフォルト値: true
 - false
   - 値: 任意の文字列
   - 意味: 入力フォームがオフの時に埋め込まれる文字列
+  - デフォルト値: false
 - default
   - 値: true か false
   - 意味: 入力フォームのデフォルト値
+  - デフォルト値: false
 
 ### 例
 ```
