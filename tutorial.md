@@ -10,9 +10,9 @@ ${type: file-name, default: filename-\yyyy\mm\dd-\HH\MM\DD-\weekday.txt,width:10
 ${type: description, value: 下記には氏名を半角スペース区切りで入力してください}
 氏名: ${type: text}
 メールアドレス: ${type: text, default: mail-address@example.com}
-${type: list, heads: ・＞, default:
+${type: list, heads: [・, '> '], indent: '　　', default:
 ・質問
-  ＞回答
+　　> 回答
 }
 希望曜日: ${type: select, selects: [月, 水, 金], default: 金}
 参加: ${type: switch, true: 可, false: 不可, default: false}
