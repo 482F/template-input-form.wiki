@@ -12,3 +12,4 @@
   - [[入力フォーム操作方法|input-form-manual]]
 - [[テンプレート書式|template]]
 - [[開発|development]]
+- [[変更履歴|changelog]]
